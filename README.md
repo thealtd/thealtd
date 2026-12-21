@@ -77,6 +77,12 @@
   </thead>
   <tbody>
   <tr>
+    <td>⭐</td>
+    <td><sub><b>the-shop</b>/mitnc</sub></td>
+    <td><sub>starred</sub></td>
+    <td><sub><code>2026-12-21</code></sub></td>
+  </tr>
+  <tr>
     <td>📤</td>
     <td><sub><b>thealtd</b>/EfiRuta</sub></td>
     <td><sub>pushed changes · 7b9d18d</sub></td>
