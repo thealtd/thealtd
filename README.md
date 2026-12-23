@@ -118,12 +118,6 @@
     <td><sub>created branch exp</sub></td>
     <td><sub><code>2026-11-24</code></sub></td>
   </tr>
-  <tr>
-    <td>📤</td>
-    <td><sub><b>thealtd</b>/EfiRuta</sub></td>
-    <td><sub>pushed changes · 1902b82</sub></td>
-    <td><sub><code>2026-11-22</code></sub></td>
-  </tr>
 
   </tbody>
 </table>
