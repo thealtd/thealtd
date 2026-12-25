@@ -112,12 +112,6 @@
     <td><sub>pushed changes · c3f0208</sub></td>
     <td><sub><code>2026-11-25</code></sub></td>
   </tr>
-  <tr>
-    <td>✨</td>
-    <td><sub><b>thealtd</b>/EfiRuta</sub></td>
-    <td><sub>created branch exp</sub></td>
-    <td><sub><code>2026-11-24</code></sub></td>
-  </tr>
 
   </tbody>
 </table>
